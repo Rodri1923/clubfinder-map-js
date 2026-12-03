@@ -53,3 +53,6 @@ Después abrí la URL que muestra la terminal.
 ## 👤 Autor
 **Rodrigo Navone**
 [GitHub](https://github.com/Rodri1923) · [LinkedIn](https://www.linkedin.com/in/rodrigonavone)
+
+## 📄 Licencia
+MIT — ver [LICENSE](LICENSE).
